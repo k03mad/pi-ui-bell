@@ -1,13 +1,13 @@
-# Pi UI Bell
-
-Get a terminal bell when [Pi](https://pi.dev) finishes working or needs your input.
-
 <p align="center">
   <a href="https://github.com/k03mad/pi-cmd-btw">btw</a> · <a href="https://github.com/k03mad/pi-cmd-context">context</a>
   │ <a href="https://github.com/k03mad/pi-tool-background">background</a> · <a href="https://github.com/k03mad/pi-tool-recall">recall</a> · <a href="https://github.com/k03mad/pi-tool-todo">todo</a>
   │ <strong><code>bell</code></strong> · <a href="https://github.com/k03mad/pi-ui-edit">edit</a> · <a href="https://github.com/k03mad/pi-ui-timer">timer</a>
   │ <a href="https://github.com/k03mad/pi-session-name">session-name</a>
 </p>
+
+# Pi UI Bell
+
+Get a terminal bell when [Pi](https://pi.dev) finishes working or needs your input.
 
 ![A bell marks the inactive pi-ui-bell tab while Pi UI Timer runs in the active tab](./screenshot.png)
 
