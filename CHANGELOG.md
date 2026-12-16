@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.3]
+
+### Changed
+
+- Updated the screenshot to show Pi UI Timer’s three dots in the active tab.
+
 ## [0.1.2]
 
 ### Changed
