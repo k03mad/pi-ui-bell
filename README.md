@@ -11,7 +11,7 @@
 
 Get a terminal bell when [Pi](https://pi.dev) finishes working or needs your input.
 
-![A bell marks the inactive pi-ui-bell tab while Pi UI Timer runs in the active tab](./screenshot.png)
+![A bell marks the inactive pi-ui-bell tab while Pi UI Timer runs in the active tab](./screenshot.svg)
 
 ## Install
 

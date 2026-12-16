@@ -1,6 +1,6 @@
 {
   "name": "@k03mad/pi-ui-bell",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ring the terminal bell when Pi finishes working or asks for input",
   "keywords": [
     "bell",
@@ -48,6 +48,6 @@
     "extensions": [
       "./index.ts"
     ],
-    "image": "https://raw.githubusercontent.com/k03mad/pi-ui-bell/master/screenshot.png"
+    "image": "https://raw.githubusercontent.com/k03mad/pi-ui-bell/master/screenshot.svg"
   }
 }
