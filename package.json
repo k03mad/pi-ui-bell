@@ -1,6 +1,6 @@
 {
   "name": "@k03mad/pi-ui-bell",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Ring the terminal bell when Pi finishes working or asks for input",
   "keywords": [
     "bell",
