@@ -23,4 +23,4 @@ pi install npm:@k03mad/pi-ui-bell
 - Rings when an extension opens a dialog that needs your input.
 - Stays quiet when you cancel a run or use Pi non-interactively.
 
-Your terminal decides how to handle the bell. It can play a sound, flash, mark an inactive tab as shown above, or stay silent. Check your terminal’s bell settings to choose how you’re notified.
+Your terminal’s bell settings determine how you’re notified.

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.7]
+
+### Changed
+
+- Simplified the README note on terminal notifications and reduced the screenshot size.
+
 ## [0.1.6]
 
 ### Changed
