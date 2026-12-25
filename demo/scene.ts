@@ -2,6 +2,6 @@ export default [
   {
     marker: 'parallel execution by default',
     bell: true,
-    activeTab: 'pi-ui-timer',
+    activeTab: 'pi-ui-editor',
   },
 ];
