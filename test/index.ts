@@ -14,16 +14,27 @@ test('rings only for interactive prompts and completed, non-aborted turns on a T
   t.mock.getter(process, 'stdout', () => output);
   const prompt = on.mock.calls.find(c => c.arguments[0] === 'ui_prompt_start')?.arguments[1];
   const settled = on.mock.calls.find(c => c.arguments[0] === 'agent_settled')?.arguments[1];
-  const ctx = {mode: 'tui'};
-  prompt({}, ctx);
-  settled({aborted: false}, ctx);
-  settled({aborted: true}, ctx);
-  prompt({}, {mode: 'rpc'});
-  output.isTTY = false;
-  settled({}, ctx);
 
-  assert.deepEqual(
-    output.write.mock.calls.map((c: {arguments: unknown[]}) => c.arguments),
-    [['\u0007'], ['\u0007']],
-  );
+  for (const [mode, tty, expected] of [
+    ['tui', true, [['\u0007']]],
+    ['rpc', true, []],
+    ['tui', false, []],
+    ['tui', undefined, []],
+  ] as const) {
+    output.isTTY = tty;
+
+    for (const [handler, event, writes] of [
+      [prompt, {}, expected],
+      [settled, {aborted: false}, expected],
+      [settled, {aborted: true}, []],
+    ] as const) {
+      output.write.mock.resetCalls();
+      handler(event, {mode});
+
+      assert.deepEqual(
+        output.write.mock.calls.map((c: {arguments: unknown[]}) => c.arguments),
+        writes,
+      );
+    }
+  }
 });
